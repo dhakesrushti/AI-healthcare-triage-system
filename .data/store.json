@@ -1,0 +1,74 @@
+{
+  "patientCounter": 26,
+  "patients": [
+    {
+      "name": "Arjun Khan",
+      "age": 7,
+      "gender": "Female",
+      "symptoms": "persistent abdominal pain with vomiting",
+      "duration": "12 hours",
+      "id": "patient_1",
+      "status": "Admitted",
+      "createdAt": "2026-03-24T16:42:16.316Z",
+      "admittedAt": "2026-03-26T19:12:49.355Z"
+    },
+    {
+      "name": "Srushti Dhake",
+      "age": 21,
+      "gender": "Female",
+      "symptoms": "headache",
+      "duration": "4 years ",
+      "medicalHistory": "migraine",
+      "id": "patient_25",
+      "status": "Waiting",
+      "createdAt": "2026-03-26T19:07:50.461Z"
+    },
+    {
+      "name": "Srushti Dhake",
+      "age": 21,
+      "gender": "Female",
+      "symptoms": "severe headache and dizziness",
+      "duration": "4 years",
+      "medicalHistory": "migraine",
+      "id": "patient_26",
+      "status": "Waiting",
+      "createdAt": "2026-04-07T13:51:19.512Z"
+    }
+  ],
+  "triageResults": [
+    {
+      "patientId": "patient_1",
+      "priority": "Urgent",
+      "score": 65,
+      "explanation": "Red flags detected: High fever (> 103°F). Vital signs abnormalities detected. Reported symptoms indicate potential severity. Age is a contributing risk factor.",
+      "redFlags": [
+        "High fever (> 103°F)"
+      ],
+      "id": "triage_patient_1_1774370536319",
+      "createdAt": "2026-03-24T16:42:16.319Z"
+    },
+    {
+      "patientId": "patient_25",
+      "priority": "Moderate",
+      "score": 20,
+      "explanation": "Red flags detected: High fever (> 103°F).",
+      "redFlags": [
+        "High fever (> 103°F)"
+      ],
+      "id": "triage_patient_25_1774552070495",
+      "createdAt": "2026-03-26T19:07:50.495Z"
+    },
+    {
+      "patientId": "patient_26",
+      "priority": "Urgent",
+      "score": 67,
+      "explanation": "Red flags detected: High fever (> 103°F). Vital signs abnormalities detected. Reported symptoms indicate potential severity.",
+      "redFlags": [
+        "High fever (> 103°F)"
+      ],
+      "id": "triage_patient_26_1775569879525",
+      "createdAt": "2026-04-07T13:51:19.525Z"
+    }
+  ],
+  "overrides": []
+}
